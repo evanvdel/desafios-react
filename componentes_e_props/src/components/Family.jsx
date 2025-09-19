@@ -1,0 +1,19 @@
+import Profile from "./Profile";
+
+const Family = ({ members }) => {
+  return (
+    <>
+      {members.map((member, index) => {
+        return (
+          <Profile
+            key={index}
+            name={member.name}
+            age={member.age}
+            job={member.job}
+          />
+        );
+      })}
+    </>
+  );
+};
+export default Family;
